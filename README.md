@@ -309,7 +309,7 @@ Legend:
 *Official Stability AI interface.* **Pricing:** Pay‑as‑you‑go (credits).
 
 ### Stable Diffusion Online
-[https://stablediffusionweb.com/](https://stablediffusionweb.com/)  
+[https://yeri.ai/](https://stablediffusionweb.com/)  
 *Free web interface for SD 1.5.* **Pricing:** Freemium (free limited, paid unlimited).
 
 ### Stable Diffusion WebUI (AUTOMATIC1111)
