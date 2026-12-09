@@ -127,6 +127,7 @@ Legend:
   - [🆓💳 Hyper3D Rodin Gen-2 — detailed 3D](#hyper3d-rodin-gen-2)
   - [🆓💳 World Labs Marble — spatial world gen](#world-labs-marble)
   - [🆓💳 Spline AI — browser 3D](#spline-ai)
+  - [🆓💳 Mint Modeler — text/image to 3D GLB + 8,500+ CC0 models](#mint-modeler)
 
 - [AI Audio Generation Models](#ai-audio-generation-models)
   - [🆓 AudioGen (Meta) — text-to-audio research](#audiogen-meta)
@@ -681,6 +682,10 @@ Legend:
 *AI‑assisted 3D design in browser.* **Pricing:** Freemium (free tier + Pro subscription).
 
 ---
+
+### Mint Modeler
+[https://mint.gg/free-ai-3d-model-generator](https://mint.gg/free-ai-3d-model-generator)  
+Free tier + credits AI 3D model generator (text/image to textured GLB) with 8,500+ free CC0 3D models (`https://mint.gg/free-3d-models`) and a hosted remote 3D MCP server (`https://mint.gg/3d-mcp-server`).
 
 ## AI Audio Generation Models
 
