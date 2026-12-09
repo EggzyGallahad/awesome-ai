@@ -66,6 +66,7 @@ Legend:
   - [🆓💳 AI21 Studio — Jurassic LLMs](#ai21-studio)
   - [🆓 BLOOM — open multilingual LLM](#bloom)
   - [🆓💳 Character.ai — chatbot personas](#characterai)
+  - [🆓💳 Character Agent — mobile character chat](#character-agent)
   - [🆓💳 Cohere Playground — enterprise LLM](#cohere-playground)
   - [💳 GPT-3 Playground — legacy OpenAI API](#gpt-3-playground)
   - [🆓💳 Once Upon a Bot — story writer](#once-upon-a-bot)
@@ -431,6 +432,10 @@ Legend:
 ### Character.ai
 [https://beta.character.ai/](https://beta.character.ai/)  
 *Conversational characters.* **Pricing:** Freemium (free + c.ai+ subscription).
+
+### Character Agent
+[https://characteragent.ai/](https://characteragent.ai/)  
+*AI character chat and roleplay on iPhone and iPad with editable memory and hands-free voice.* **Pricing:** Freemium.
 
 ### Cohere Playground
 [https://dashboard.cohere.com/playground](https://dashboard.cohere.com/playground)  
