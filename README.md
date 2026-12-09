@@ -127,6 +127,7 @@ Legend:
   - [🆓💳 Hyper3D Rodin Gen-2 — detailed 3D](#hyper3d-rodin-gen-2)
   - [🆓💳 World Labs Marble — spatial world gen](#world-labs-marble)
   - [🆓💳 Spline AI — browser 3D](#spline-ai)
+  - [🆓💳 Mint Modeler — text/image to 3D GLB + 8,500+ CC0 models](#mint-modeler)
 
 - [AI Audio Generation Models](#ai-audio-generation-models)
   - [🆓 AudioGen (Meta) — text-to-audio research](#audiogen-meta)
