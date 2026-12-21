@@ -672,6 +672,10 @@ Legend:
 [https://hyper3d.ai/](https://hyper3d.ai/)  
 *High‑detail 3D generation.* **Pricing:** Freemium (Education €15/mo, Creator €30/mo, Commercial €120/mo).
 
+### Seele AI
+[https://www.seeles.ai/3d-generator](https://www.seeles.ai/3d-generator)
+*Text or image to 3D models with mesh editing and auto-rigging.* **Pricing:** Freemium (starter credits and paid plans).
+
 ### World Labs Marble
 [https://worldlabs.ai/](https://worldlabs.ai/)  
 *Fei‑Fei Li’s spatial intelligence model.* **Pricing:** Freemium (credit‑based).
