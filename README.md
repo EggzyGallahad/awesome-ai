@@ -212,6 +212,9 @@ Legend:
 [https://www.artbreeder.com/beta/browse](https://www.artbreeder.com/beta/browse)  
 *Breed and blend images using GANs.* **Pricing:** Freemium (free tier + paid plans).
 
+### Veselo AI Studio
+[https://veselo.ai/en/studio](https://veselo.ai/en/studio)  
+*All-in-one AI image, video, chat, voice, and music studio plus 83 free no-signup tools and a 306+ model API.* **Pricing:** Freemium (83 free tools + pay-as-you-go studio/API).
 ### Canva Text to Image
 [https://www.canva.com/apps/text-to-image-(beta)](https://www.canva.com/apps/text-to-image-(beta))  
 *AI image generation inside Canva.* **Pricing:** Freemium (free + Canva Pro).
