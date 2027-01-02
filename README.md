@@ -492,6 +492,10 @@ Legend:
 [https://replicate.com/nightmareai/cogvideo](https://replicate.com/nightmareai/cogvideo)  
 *Open‑source text‑to‑video from THUDM.* **Pricing:** Freemium.
 
+### GenPlenty
+[https://genplenty.com/text-to-video](https://genplenty.com/text-to-video)<br>
+*Generate a clip from a text prompt and review the credit estimate before rendering.* **Pricing:** Paid subscription with credits.
+
 ### Google Imagen Video
 [https://imagen.research.google/video/](https://imagen.research.google/video/)  
 *Google’s high‑quality video model.* **Pricing:** Research / Unreleased.
